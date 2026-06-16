@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 :root {
-  --background: #fdf8f0;
-  --foreground: #1c1007;
+  --background: #1a0a02;
+  --foreground: #f5ead8;
 }
 
 body {

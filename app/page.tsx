@@ -12,7 +12,7 @@ export default function Home() {
     {
       name: "Priya S.",
       review:
-        "Brew Haven has become my morning ritual. The espresso is perfectly balanced — never bitter, never weak. It's the best cup in the city.",
+        "Brew Hell has become my morning ritual. The espresso is perfectly balanced — never bitter, never weak. It's the best cup in the city.",
     },
     {
       name: "Rahul M.",
@@ -22,21 +22,21 @@ export default function Home() {
     {
       name: "Ananya K.",
       review:
-        "Quiet corners, great music, and a pour over that tastes like it was made just for me. Brew Haven is my go-to spot for work and reflection.",
+        "Quiet corners, great music, and a pour over that tastes like it was made just for me. Brew Hell is my go-to spot for work and reflection.",
     },
   ];
 
   return (
-    <main className="min-h-screen" style={{ backgroundColor: "#fdf8f0" }}>
+    <main className="min-h-screen" style={{ backgroundColor: "#1a0a02" }}>
       {/* Navbar */}
       <nav className="w-full px-6 py-4 flex items-center justify-between border-b border-amber-200">
-        <span className="text-2xl font-bold tracking-tight" style={{ color: "#3b1f0a" }}>
-          Brew Haven
+        <span className="text-2xl font-bold tracking-tight" style={{ color: "#e8d5b0" }}>
+          Brew Hell
         </span>
         <a
           href="#menu"
           className="text-sm font-semibold px-4 py-2 rounded"
-          style={{ backgroundColor: "#3b1f0a", color: "#fdf8f0" }}
+          style={{ backgroundColor: "#0d0501", color: "#1a0a02" }}
         >
           View Menu
         </a>
@@ -44,19 +44,19 @@ export default function Home() {
 
       {/* Hero Section */}
       <section className="max-w-3xl mx-auto px-6 py-24 text-center">
-        <p className="text-sm uppercase tracking-widest mb-4" style={{ color: "#a0522d" }}>
+        <p className="text-sm uppercase tracking-widest mb-4" style={{ color: "#d4895a" }}>
           Est. 2018 · Raipur, Chhattisgarh
         </p>
-        <h1 className="text-4xl md:text-6xl font-bold leading-tight mb-6" style={{ color: "#3b1f0a" }}>
+        <h1 className="text-4xl md:text-6xl font-bold leading-tight mb-6" style={{ color: "#e8d5b0" }}>
           Freshly Brewed Coffee,<br />Every Day
         </h1>
-        <p className="text-lg md:text-xl mb-10" style={{ color: "#6b4226", maxWidth: "520px", margin: "0 auto 2.5rem" }}>
+        <p className="text-lg md:text-xl mb-10" style={{ color: "#c4956a", maxWidth: "520px", margin: "0 auto 2.5rem" }}>
           From single-origin pour overs to velvety espresso — each cup is made with care, served with warmth.
         </p>
         <a
           href="#menu"
           className="inline-block text-base font-semibold px-8 py-3 rounded"
-          style={{ backgroundColor: "#3b1f0a", color: "#fdf8f0" }}
+          style={{ backgroundColor: "#0d0501", color: "#1a0a02" }}
         >
           View Menu
         </a>
@@ -64,52 +64,52 @@ export default function Home() {
 
       {/* Divider */}
       <div className="max-w-4xl mx-auto px-6">
-        <hr style={{ borderColor: "#d4a46a" }} />
+        <hr style={{ borderColor: "#4a2010" }} />
       </div>
 
       {/* Brand Story */}
       <section className="max-w-2xl mx-auto px-6 py-20 text-center">
-        <p className="text-xs uppercase tracking-widest mb-4" style={{ color: "#a0522d" }}>
+        <p className="text-xs uppercase tracking-widest mb-4" style={{ color: "#d4895a" }}>
           Our Story
         </p>
-        <h2 className="text-3xl font-bold mb-6" style={{ color: "#3b1f0a" }}>
+        <h2 className="text-3xl font-bold mb-6" style={{ color: "#e8d5b0" }}>
           Born from a love of great coffee
         </h2>
-        <p className="text-base leading-relaxed" style={{ color: "#5c3317" }}>
-          Brew Haven started as a simple idea: what if your neighborhood had a coffee shop that treated every cup like a craft? In 2018, we opened our doors on a quiet street in Raipur with one espresso machine, a small batch of Ethiopian beans, and a whole lot of passion. Today, we source directly from farmers across India and Ethiopia, roast in small batches, and brew every order by hand. The coffee is different here — because we make it that way on purpose.
+        <p className="text-base leading-relaxed" style={{ color: "#b8845a" }}>
+          Brew Hell started as a simple idea: what if your neighborhood had a coffee shop that treated every cup like a craft? In 2018, we opened our doors on a quiet street in Raipur with one espresso machine, a small batch of Ethiopian beans, and a whole lot of passion. Today, we source directly from farmers across India and Ethiopia, roast in small batches, and brew every order by hand. The coffee is different here — because we make it that way on purpose.
         </p>
       </section>
 
       {/* Divider */}
       <div className="max-w-4xl mx-auto px-6">
-        <hr style={{ borderColor: "#d4a46a" }} />
+        <hr style={{ borderColor: "#4a2010" }} />
       </div>
 
       {/* About Us */}
       <section className="max-w-2xl mx-auto px-6 py-20 text-center">
-        <p className="text-xs uppercase tracking-widest mb-4" style={{ color: "#a0522d" }}>
+        <p className="text-xs uppercase tracking-widest mb-4" style={{ color: "#d4895a" }}>
           About Us
         </p>
-        <h2 className="text-3xl font-bold mb-6" style={{ color: "#3b1f0a" }}>
+        <h2 className="text-3xl font-bold mb-6" style={{ color: "#e8d5b0" }}>
           A place to slow down
         </h2>
-        <p className="text-base leading-relaxed" style={{ color: "#5c3317" }}>
-          Brew Haven is more than a coffee shop &mdash; it&apos;s a space where the city slows down. We designed every corner for comfort: soft light, wooden tables, unhurried service. Whether you come to work, read, or simply sit with a good cup, you belong here. We&apos;re a small team of coffee lovers who believe that a great drink deserves a great environment. Come in. Stay a while.
+        <p className="text-base leading-relaxed" style={{ color: "#b8845a" }}>
+          Brew Hell is more than a coffee shop &mdash; it&apos;s a space where the city slows down. We designed every corner for comfort: soft light, wooden tables, unhurried service. Whether you come to work, read, or simply sit with a good cup, you belong here. We&apos;re a small team of coffee lovers who believe that a great drink deserves a great environment. Come in. Stay a while.
         </p>
       </section>
 
       {/* Divider */}
       <div className="max-w-4xl mx-auto px-6">
-        <hr style={{ borderColor: "#d4a46a" }} />
+        <hr style={{ borderColor: "#4a2010" }} />
       </div>
 
       {/* Menu */}
       <section id="menu" className="max-w-4xl mx-auto px-6 py-20">
         <div className="text-center mb-12">
-          <p className="text-xs uppercase tracking-widest mb-4" style={{ color: "#a0522d" }}>
+          <p className="text-xs uppercase tracking-widest mb-4" style={{ color: "#d4895a" }}>
             What We Brew
           </p>
-          <h2 className="text-3xl font-bold" style={{ color: "#3b1f0a" }}>
+          <h2 className="text-3xl font-bold" style={{ color: "#e8d5b0" }}>
             Our Menu
           </h2>
         </div>
@@ -118,12 +118,12 @@ export default function Home() {
             <div
               key={item.name}
               className="flex items-center justify-between px-6 py-5 rounded-lg border"
-              style={{ borderColor: "#d4a46a", backgroundColor: "#fff8ee" }}
+              style={{ borderColor: "#4a2010", backgroundColor: "#2a0f04" }}
             >
-              <span className="text-base font-semibold" style={{ color: "#3b1f0a" }}>
+              <span className="text-base font-semibold" style={{ color: "#e8d5b0" }}>
                 {item.name}
               </span>
-              <span className="text-base font-bold" style={{ color: "#a0522d" }}>
+              <span className="text-base font-bold" style={{ color: "#d4895a" }}>
                 {item.price}
               </span>
             </div>
@@ -133,16 +133,16 @@ export default function Home() {
 
       {/* Divider */}
       <div className="max-w-4xl mx-auto px-6">
-        <hr style={{ borderColor: "#d4a46a" }} />
+        <hr style={{ borderColor: "#4a2010" }} />
       </div>
 
       {/* Testimonials */}
       <section className="max-w-4xl mx-auto px-6 py-20">
         <div className="text-center mb-12">
-          <p className="text-xs uppercase tracking-widest mb-4" style={{ color: "#a0522d" }}>
+          <p className="text-xs uppercase tracking-widest mb-4" style={{ color: "#d4895a" }}>
             What People Say
           </p>
-          <h2 className="text-3xl font-bold" style={{ color: "#3b1f0a" }}>
+          <h2 className="text-3xl font-bold" style={{ color: "#e8d5b0" }}>
             Guest Reviews
           </h2>
         </div>
@@ -151,12 +151,12 @@ export default function Home() {
             <div
               key={t.name}
               className="p-6 rounded-lg border"
-              style={{ borderColor: "#d4a46a", backgroundColor: "#fff8ee" }}
+              style={{ borderColor: "#4a2010", backgroundColor: "#2a0f04" }}
             >
-              <p className="text-sm leading-relaxed mb-4" style={{ color: "#5c3317" }}>
+              <p className="text-sm leading-relaxed mb-4" style={{ color: "#b8845a" }}>
                 &ldquo;{t.review}&rdquo;
               </p>
-              <p className="text-sm font-bold" style={{ color: "#3b1f0a" }}>
+              <p className="text-sm font-bold" style={{ color: "#e8d5b0" }}>
                 — {t.name}
               </p>
             </div>
@@ -167,11 +167,11 @@ export default function Home() {
       {/* Footer */}
       <footer
         className="w-full px-6 py-12 mt-4"
-        style={{ backgroundColor: "#3b1f0a", color: "#fdf8f0" }}
+        style={{ backgroundColor: "#0d0501", color: "#1a0a02" }}
       >
         <div className="max-w-4xl mx-auto flex flex-col md:flex-row md:items-start md:justify-between gap-8">
           <div>
-            <p className="text-xl font-bold mb-1">Brew Haven</p>
+            <p className="text-xl font-bold mb-1">Brew Hell</p>
             <p className="text-sm opacity-70">Your daily cup, done right.</p>
           </div>
           <div className="text-sm space-y-2 opacity-90">
@@ -183,7 +183,7 @@ export default function Home() {
         </div>
         <div className="max-w-4xl mx-auto mt-10 pt-6 border-t border-amber-900">
           <p className="text-xs opacity-50 text-center">
-            © {new Date().getFullYear()} Brew Haven. All rights reserved.
+            © {new Date().getFullYear()} Brew Hell. All rights reserved.
           </p>
         </div>
       </footer>
